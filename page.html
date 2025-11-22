@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tyron Jnr | Producer & Artist</title>
+    <style>
+                body {
+                    animation: fadeIn 1.2s ease;
+                }
+                @keyframes fadeIn {
+                    from { opacity: 0; }
+                    to { opacity: 1; }
+                }
+        body {
+            background: linear-gradient(135deg, #0a0a23 0%, #1e3c72 100%);
+            color: #fff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+        }
+        .main-header {
+            text-align: center;
+            margin-bottom: 0;
+            display: inline;
+        }
+        .main-header h1 {
+            font-size: 3.2rem;
+            color: #2196f3;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            text-shadow: 0 4px 24px #2196f3, 0 2px 8px #000;
+        }
+        .main-header h3 {
+            font-size: 1.5rem;
+            color: #fff;
+            font-weight: 400;
+            margin-top: 0;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 8px #2196f3;
+        }
+        .smoke {
+            position: relative;
+            width: 180px;
+            height: 40px;
+            margin: 0 auto 30px auto;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .smoke span {
+            position: absolute;
+            bottom: 0;
+            width: 18px;
+            height: 18px;
+            background: rgba(255,255,255,0.18);
+            border-radius: 50%;
+            filter: blur(4px);
+            animation: smokeUp 2.8s infinite;
+            opacity: 0.7;
+        }
+        .smoke span:nth-child(1) { left: 10px; animation-delay: 0s; }
+        .smoke span:nth-child(2) { left: 40px; animation-delay: 0.5s; }
+        .smoke span:nth-child(3) { left: 80px; animation-delay: 1s; }
+        .smoke span:nth-child(4) { left: 120px; animation-delay: 1.5s; }
+        .smoke span:nth-child(5) { left: 150px; animation-delay: 2s; }
+        @keyframes smokeUp {
+            0% { transform: translateY(0) scale(1); opacity: 0.7; }
+            50% { opacity: 0.5; }
+            100% { transform: translateY(-40px) scale(1.5); opacity: 0; }
+        }
+        nav {
+            padding: 2px 0 5px 0;
+            text-align: center;
+            display: inline-flex;
+            justify-items:flex-start;
+            margin-top: 30px;
+            
+        }
+        nav a {
+            color: #2196f3;;
+            padding: 13px 32px;
+            margin: 0 12px;            
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: background 0.3s, color 0.3s, box-shadow 0.3s, border 0.3s;
+           
+        }
+        nav a:hover {
+            color: #fff;
+            box-shadow: 0 4px 18px rgba(33,150,243,0.18);
+        }
+        .music-wave {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            margin: 40px auto 0 auto;
+            height: 60px;
+            max-width: 300px;
+            margin-bottom: 50px;
+            margin-top: -10px;
+        }
+        .bar {
+            width: 10px;
+            margin: 0 4px;
+            background: linear-gradient(180deg, #2196f3 60%, #fff 100%);
+            border-radius: 6px;
+            animation: wave 1.2s infinite ease-in-out;
+        }
+        .bar:nth-child(1) { height: 30px; animation-delay: 0s; }
+        .bar:nth-child(2) { height: 50px; animation-delay: 0.2s; }
+        .bar:nth-child(3) { height: 40px; animation-delay: 0.4s; }
+        .bar:nth-child(4) { height: 60px; animation-delay: 0.6s; }
+        .bar:nth-child(5) { height: 35px; animation-delay: 0.8s; }
+        .bar:nth-child(6) { height: 45px; animation-delay: 1s; }
+        @keyframes wave {
+            0%, 100% { transform: scaleY(1); }
+            50% { transform: scaleY(1.7); }
+        }
+        section {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            background: rgba(255, 255, 255, 0.1); /* Blend with background */
+        }
+        section > div {
+            flex: 1 1 45%;
+            min-width: 220px;
+        }
+        section img {
+            width: 100px; /* Set width to 300px */
+            height: 100px; /* Set height to 400px */
+            display: block;
+            border-radius: 8px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+            object-fit: cover;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+        section > div {
+            flex: 1 1 45%;
+            min-width: 220px;
+        }
+        section img {
+            width:350px;
+            height: 400px;
+            display: block;
+            border-radius: 8px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+            object-fit: cover;
+        } 
+        nav h1{
+            inline-flex;
+        }
+        </style>
+</head>
+<body>
+    <nav>
+        <a href="http://127.0.0.1:3002/TYRON'S PAGE/About.html?serverWindowId=7fb146d0-b8c4-431f-91d8-6417cf2a8372">About</a>
+        <a href="http://127.0.0.1:3002/TYRON'S PAGE/music.html?serverWindowId=4d294fca-b090-41b7-9db4-f72f56d64b3a">Music</a>
+        <a href="http://127.0.0.1:3002/TYRON'S PAGE/Socials.html?serverWindowId=d37e8ce3-3139-4f2c-a5e5-6a5fa22672be">Socials</a>
+    </nav> 
+    <div class="main-header">
+        <h1>Tyron Jnr | Producer & Artist</h1>
+        <h3>A Musician and Producer</h3>
+        <div class="smoke">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="music-wave">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    <div>
+           
+    </div>
+    <section>
+        <div>
+            <img src="image/13194905-9.webp" alt="Joy is coming">
+        </div>
+        <div>
+            <img src="image/15145239-9.webp" alt="">
+        </div>
+    </section>
+    <footer style="margin-top:40px;text-align:center;color:#b0c4de;font-size:16px;letter-spacing:1px;opacity:0.85;">
+        &copy; 2025 Tyron Jnr. All rights reserved.
+    </footer>
+</body>
+</html>
